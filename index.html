@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f3ed">
+<title>누누오피스</title>
+<style>
+:root{--bg:#f5f3ed;--ink:#263129;--muted:#667168;--line:#dbe2d7;--green:#41634c}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Malgun Gothic",sans-serif}.wrap{max-width:1060px;margin:auto;padding:0 24px 64px}header{display:flex;align-items:center;justify-content:space-between;padding:28px 0;border-bottom:1px solid var(--line)}.logo{display:flex;align-items:center;gap:10px;font-size:18px;font-weight:800;letter-spacing:-.04em}.mark{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--green);color:#fff;font-size:13px}header small{color:var(--muted)}.hero{display:grid;grid-template-columns:1fr 250px;align-items:end;gap:26px;padding:64px 0 42px}.pill{display:inline-block;padding:6px 12px;border-radius:30px;background:#e5f0db;color:var(--green);font-size:12px;font-weight:700;letter-spacing:.08em}h1{margin:18px 0 12px;font-size:clamp(42px,6vw,70px);line-height:1.12;letter-spacing:-.075em}.hero p{max-width:560px;margin:0;color:var(--muted);font-size:17px;word-break:keep-all}.datebox{padding:24px;border:1px solid #b8cdb7;border-radius:20px;background:#d9eac5}.datebox span{display:block;color:#536c4e;font-size:12px;font-weight:800}.datebox strong{display:block;margin-top:8px;font-size:28px;letter-spacing:-.05em}.datebox em{font-style:normal;color:#536c4e}h2{margin:0 0 17px;font-size:20px;letter-spacing:-.04em}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{min-height:220px;padding:25px;border:1px solid var(--line);border-radius:20px;background:#fffefa;box-shadow:0 10px 26px #253a2608}.icon{display:grid;place-items:center;width:40px;height:40px;border-radius:12px;background:#e8f0e3;font-size:19px}.card:nth-child(2) .icon{background:#f6dccb}.card:nth-child(3) .icon{background:#e3eaf5}h3{margin:18px 0 5px;font-size:18px;letter-spacing:-.04em}.card p{margin:0;color:var(--muted);font-size:14px;word-break:keep-all}.empty{margin-top:22px;padding-top:15px;border-top:1px solid var(--line);color:#818b82;font-size:13px}.note{display:flex;justify-content:space-between;align-items:center;margin-top:18px;padding:18px 22px;border:1px solid #e8d9c9;border-radius:16px;background:#fbf0e8}.note p{margin:0;color:#736b65;font-size:14px}.note b{font-size:24px}footer{display:flex;justify-content:space-between;margin-top:50px;padding-top:18px;border-top:1px solid var(--line);color:#929a91;font-size:12px}@media(max-width:720px){.wrap{padding:0 18px 45px}header small{display:none}.hero{grid-template-columns:1fr;padding:42px 0 34px}.datebox{max-width:270px}.cards{grid-template-columns:1fr}.card{min-height:190px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><div class="logo"><span class="mark">NU</span>누누오피스</div><small>NUNU OFFICE · 작은 하루의 시작</small></header>
+<main>
+<section class="hero"><div><span class="pill">MY LITTLE OFFICE</span><h1>오늘도, 차근차근.</h1><p>일정과 할 일, 떠오른 생각을 한눈에 볼 수 있는 나만의 작은 공간입니다.</p></div><div class="datebox"><span>TODAY</span><strong id="today">오늘</strong><em>좋은 하루 보내세요</em></div></section>
+<section aria-labelledby="overview"><h2 id="overview">한눈에 보기</h2><div class="cards"><article class="card"><div class="icon" aria-hidden="true">▦</div><h3>오늘의 일정</h3><p>오늘 챙겨야 할 약속과 시간을 모아보세요.</p><div class="empty">아직 등록된 일정이 없어요</div></article><article class="card"><div class="icon" aria-hidden="true">✓</div><h3>진행 중인 일</h3><p>지금 집중하고 있는 일을 가볍게 정리해보세요.</p><div class="empty">아직 등록된 할 일이 없어요</div></article><article class="card"><div class="icon" aria-hidden="true">✎</div><h3>빠른 메모</h3><p>잊고 싶지 않은 생각을 여기에 남겨두세요.</p><div class="empty">아직 등록된 메모가 없어요</div></article></div><div class="note"><p><strong>오늘의 한마디</strong><br>큰일도 작은 한 걸음에서 시작돼요.</p><b aria-hidden="true">✳</b></div></section>
+</main><footer><span>© NUNU OFFICE</span><span>Made for a calmer day</span></footer>
+</div>
+<script>document.getElementById('today').textContent=new Intl.DateTimeFormat('ko-KR',{timeZone:'Asia/Seoul',month:'long',day:'numeric',weekday:'long'}).format(new Date());</script>
+</body>
+</html>
